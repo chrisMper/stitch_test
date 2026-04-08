@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Spice &amp; Stone | Sensory Menu</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container": "#f0eded",
+              "surface-tint": "#bb1809",
+              "primary": "#870500",
+              "outline": "#906f6a",
+              "secondary-fixed-dim": "#b0c6ff",
+              "on-error-container": "#93000a",
+              "surface-dim": "#dcd9d9",
+              "primary-container": "#b20f03",
+              "secondary-fixed": "#d9e2ff",
+              "on-secondary": "#ffffff",
+              "on-primary": "#ffffff",
+              "on-primary-fixed": "#400100",
+              "error": "#ba1a1a",
+              "on-tertiary": "#ffffff",
+              "on-primary-container": "#ffc0b6",
+              "surface-container-lowest": "#ffffff",
+              "on-surface": "#1b1c1c",
+              "on-tertiary-fixed-variant": "#00419f",
+              "surface-variant": "#e4e2e1",
+              "surface-bright": "#fbf9f8",
+              "surface-container-highest": "#e4e2e1",
+              "secondary": "#375ca8",
+              "error-container": "#ffdad6",
+              "tertiary-fixed": "#dae2ff",
+              "on-secondary-fixed": "#001944",
+              "inverse-surface": "#303030",
+              "surface-container-high": "#eae8e7",
+              "tertiary-container": "#0051c3",
+              "outline-variant": "#e5beb7",
+              "inverse-on-surface": "#f3f0f0",
+              "on-secondary-container": "#103e89",
+              "surface-container-low": "#f6f3f2",
+              "tertiary-fixed-dim": "#b1c5ff",
+              "on-surface-variant": "#5c403b",
+              "on-error": "#ffffff",
+              "on-primary-fixed-variant": "#920600",
+              "inverse-primary": "#ffb4a7",
+              "background": "#fbf9f8",
+              "surface": "#fbf9f8",
+              "tertiary": "#003b93",
+              "on-tertiary-container": "#beceff",
+              "primary-fixed-dim": "#ffb4a7",
+              "on-background": "#1b1c1c",
+              "primary-fixed": "#ffdad4",
+              "on-secondary-fixed-variant": "#19438e",
+              "on-tertiary-fixed": "#001947",
+              "secondary-container": "#8aacfe"
+            },
+            fontFamily: {
+              "headline": ["Noto Serif"],
+              "body": ["Plus Jakarta Sans"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #1b1c1c; /* Explicit Dark Surface */
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body text-surface-bright selection:bg-primary-container selection:text-white">
+<!-- TopAppBar Execution -->
+<nav class="fixed top-0 w-full z-50 bg-[#1b1c1c] backdrop-blur-xl bg-opacity-80 no-border transition-colors duration-300">
+<div class="flex justify-between items-center px-8 py-6 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#ffb4a9] cursor-pointer">menu</span>
+<span class="font-['Noto_Serif'] font-bold text-[#fbf9f8] tracking-widest uppercase">The Spice &amp; Stone</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide opacity-70 hover:text-[#B20F03] transition-all duration-300" href="#">Heritage</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide text-[#B20F03] font-bold border-b-2 border-[#B20F03] pb-1" href="#">Menu</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide opacity-70 hover:text-[#B20F03] transition-all duration-300" href="#">Reservations</a>
+<a class="font-['Plus_Jakarta_Sans'] text-sm tracking-wide opacity-70 hover:text-[#B20F03] transition-all duration-300" href="#">Contact</a>
+</div>
+<button class="bg-primary text-on-primary px-6 py-2 font-label text-xs uppercase tracking-widest active:scale-95 duration-150 rounded-lg">
+                Reserve
+            </button>
+</div>
+</nav>
+<main class="pt-32 pb-24 px-6 md:px-12 max-w-7xl mx-auto">
+<!-- Hero Editorial Section -->
+<header class="mb-24 flex flex-col md:flex-row gap-12 items-end">
+<div class="md:w-1/2">
+<h1 class="font-headline text-5xl md:text-7xl lg:text-8xl text-surface-bright leading-tight">
+                    The Culinary <br/> <span class="italic text-primary-fixed-dim">Archive</span>
+</h1>
+<p class="mt-8 text-surface-dim font-body text-lg max-w-md opacity-80 leading-relaxed">
+                    A curated selection of Sri Lankan heritage, translated through the lens of modern stone-ground spices and coastal traditions.
+                </p>
+</div>
+<div class="md:w-1/2 relative group">
+<div class="aspect-[4/5] overflow-hidden rounded-xl">
+<img class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-700" data-alt="overhead shot of various Sri Lankan clay pots filled with colorful curries, aromatic rice, and fresh herbs on a dark rustic table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrHVwPbVync1cmO5ttedPSXmKpkNMd7O0um-jQgLj3L8i-i5f8psWUgOhdtRoq3NJeZsM-0g5j5f1PvMeO0E5uo_G1ceT9kWfynUT16Scz8Px_Hl-iocOYONc_aEOe9LcrohbzlvCyhvvTLg7Fuzp7UGWvfMpPmKsPrfFY2gpUsGKVDzzrM3X8cJC1xZ29X92WV-_fjMfsyxViDpZ5UuSLs2NS7Pf5wSBHt6cmUTHmjMFVRsGuFFQDx1Sj6YzIgizD9QLl7_FC1As"/>
+</div>
+<div class="absolute -bottom-6 -left-6 bg-primary-container p-6 rounded-lg shadow-2xl hidden md:block">
+<p class="font-label text-[10px] uppercase tracking-[0.3em] text-on-primary-container mb-2">Signature Selection</p>
+<p class="font-headline text-xl text-white">Ceylon Black Pork Curry</p>
+</div>
+</div>
+</header>
+<!-- Menu Navigation - Floating Filter -->
+<div class="sticky top-28 z-40 mb-20 flex justify-center">
+<div class="bg-[#252525] px-8 py-4 rounded-full shadow-xl flex gap-12 items-center backdrop-blur-md bg-opacity-90">
+<a class="font-label text-xs uppercase tracking-widest text-primary-fixed-dim hover:text-white transition-colors" href="#rice-curry">Rice &amp; Curry</a>
+<a class="font-label text-xs uppercase tracking-widest opacity-60 hover:opacity-100 transition-opacity" href="#hoppers">Hoppers</a>
+<a class="font-label text-xs uppercase tracking-widest opacity-60 hover:opacity-100 transition-opacity" href="#short-eats">Short Eats</a>
+</div>
+</div>
+<!-- Rice & Curry Section -->
+<section class="mb-32" id="rice-curry">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
+<h2 class="font-headline text-4xl md:text-5xl text-surface-bright">Rice &amp; Curry</h2>
+<span class="font-label text-[10px] uppercase tracking-[0.4em] opacity-40">The Foundation of the Island</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-20">
+<!-- Item 1 -->
+<div class="group cursor-pointer">
+<div class="mb-6 aspect-square overflow-hidden bg-[#252525] rounded-xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Close up of a vibrant red Jaffna crab curry with curry leaves and coastal spices in a dark ceramic bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT0XoSlvV3RkLYJ1ItkzB_4wnVZiuPYN2Pv6gP6atXekAyvtC_QFpbRHPaf3X-DczSAP3iALPYAYZpacbejRi5Q36SS5gu1U7ZmfBq97AUO8CvcPKqSWupJNS2JeRhuGRgVtM9bznoZzTKJD8_RP49BTJC0B3-kMe9oZ1M3lXBMwsP60-VtnIuLeNKYTZQxipRhFfqwlK97LesmHhqtYDUsgzJJCsc0MRLt_f9MMZa1n2PEnuYQMIR6gf18WtY1MkWMcp2as8yHwk"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline text-2xl text-surface-bright group-hover:text-primary-fixed-dim transition-colors">Jaffna Crab Feast</h3>
+<span class="font-headline text-lg text-primary-fixed-dim">$38</span>
+</div>
+<p class="text-sm text-surface-dim opacity-70 leading-relaxed font-light mb-4">Blue swimmer crab, hand-ground Jaffna spices, murunga leaves, served with steamed red rice.</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-[#252525] text-[9px] uppercase tracking-tighter text-outline-variant rounded">Spice: Intense</span>
+<span class="px-2 py-1 bg-[#252525] text-[9px] uppercase tracking-tighter text-outline-variant rounded">Origin: North</span>
+</div>
+</div>
+<!-- Item 2 -->
+<div class="group cursor-pointer">
+<div class="mb-6 aspect-square overflow-hidden bg-[#252525] rounded-xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Dhal curry topped with tempered mustard seeds and dried chilies in a simple stone bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9F7bMmKkLcbksmhDGA25Q7N9yCBMXCUBe-6EylWsglhSuc7OK0dlSxgbLiMSIrxa57Bxx0Qq59ZxOFiEQQ4Nyg3ehtCyrnhuOiw-mk1a6TApRt4uG9i2_m9B3Dqsm_3xuFfmnvjB0pk4sNmOJlqAA4G54EKgDjgY_RqsDzuVaxBUEGqDXUE8S2CCfSZLx0PfH3L9eQVZz-CVc21Mey3T6WKzkpK-FEfoVBbCKwg-9cQzbRPRR_DBGMuRcvhqygddAAGyLcuhasg0"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline text-2xl text-surface-bright group-hover:text-primary-fixed-dim transition-colors">Stone Dhal</h3>
+<span class="font-headline text-lg text-primary-fixed-dim">$18</span>
+</div>
+<p class="text-sm text-surface-dim opacity-70 leading-relaxed font-light mb-4">Yellow lentils tempered with ghee, mustard seeds, and smoked heirloom chilies.</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-[#252525] text-[9px] uppercase tracking-tighter text-outline-variant rounded">Vegetarian</span>
+<span class="px-2 py-1 bg-[#252525] text-[9px] uppercase tracking-tighter text-outline-variant rounded">Creamy</span>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="group cursor-pointer lg:mt-12">
+<div class="mb-6 aspect-square overflow-hidden bg-[#252525] rounded-xl">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="traditional Sri Lankan lamprais wrapped in a burnt banana leaf with visible steam and rice grains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDUn5gJZdrHUz-dBBGh6rWjnXC7Qf9383rybnSDZ5erX-ImWe6QjaMX9fG_f_otknBzpvrrCIcRS_hL0o31GOHw0CA-76nKEfYLBz1ang_ImdZSJdtGJU74oCT6NGRPg7FH0ew32TMPPKOWhsn-S3dNxZ-k2C00lMD3nIoLWbivUHA5FT1YroTGVKZ9Kyv4wT99aYKUfPqs-W_6DCf8YEAuAHXhtqnAxQusZJJWdw1_k2irmV7h5TjFb34QIqW4Iogcc5Pfpfnqrc"/>
+</div>
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline text-2xl text-surface-bright group-hover:text-primary-fixed-dim transition-colors">Heirloom Lamprais</h3>
+<span class="font-headline text-lg text-primary-fixed-dim">$24</span>
+</div>
+<p class="text-sm text-surface-dim opacity-70 leading-relaxed font-light mb-4">Short-grain rice, three-meat curry, and seeni sambol, slow-baked in banana leaves.</p>
+<div class="flex gap-2">
+<span class="px-2 py-1 bg-[#252525] text-[9px] uppercase tracking-tighter text-outline-variant rounded">Dutch-Burgher</span>
+<span class="px-2 py-1 bg-[#252525] text-[9px] uppercase tracking-tighter text-outline-variant rounded">Fragrant</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Hoppers Section - Editorial Layout -->
+<section class="mb-32 p-12 bg-[#252525] rounded-3xl relative overflow-hidden" id="hoppers">
+<div class="absolute top-0 right-0 w-1/3 h-full opacity-20 pointer-events-none">
+<img class="w-full h-full object-cover rotate-12 scale-150" data-alt="abstract close up of the crisp lacy texture of a hopper appam with golden edges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwqMc7Q2dlwMm70QMqFtvxpElS1TzaDmuoCeb68JGUlcXXtR4XVUdIo1JxztW6tj9tEIiVML8uygAHuhqVd15PNssrsNYP58OAzk2v1PqnfE7e5L_2W0kkGyEssHcP0g1jX6h2W1NtNo77V_-D1s29525ZFyBG-GPvc0lvonqwoXE-fsY_I43YR901gDJmlE4z03adWuz9_jePh-3MtzU3jLnaIGUjggqVj31LVGD_IAugoVvZRxQEWrM8Ia_FKFpCLK8ZGr6xVIk"/>
+</div>
+<div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-16">
+<div>
+<h2 class="font-headline text-5xl text-primary-fixed-dim mb-8">The Hopper Ritual</h2>
+<p class="text-surface-dim opacity-80 mb-12 max-w-sm leading-relaxed">Fermented rice flour and coconut milk, swirled in a wok to create a crisp lace-edged bowl with a soft, pillowy center.</p>
+<div class="space-y-10">
+<div class="flex justify-between items-end border-b border-[#333333] pb-4 group">
+<div>
+<h4 class="font-headline text-xl text-surface-bright">The Classic Egg Hopper</h4>
+<p class="text-xs font-label text-outline uppercase tracking-widest mt-1">Farm Egg, Black Pepper</p>
+</div>
+<span class="font-headline text-xl text-primary-fixed-dim">$9</span>
+</div>
+<div class="flex justify-between items-end border-b border-[#333333] pb-4 group">
+<div>
+<h4 class="font-headline text-xl text-surface-bright">Beetroot &amp; Coconut</h4>
+<p class="text-xs font-label text-outline uppercase tracking-widest mt-1">Organic Beet, Toasted Coconut</p>
+</div>
+<span class="font-headline text-xl text-primary-fixed-dim">$11</span>
+</div>
+<div class="flex justify-between items-end border-b border-[#333333] pb-4 group">
+<div>
+<h4 class="font-headline text-xl text-surface-bright">Jaggery Sweet Hopper</h4>
+<p class="text-xs font-label text-outline uppercase tracking-widest mt-1">Kithul Treacle, Coconut Cream</p>
+</div>
+<span class="font-headline text-xl text-primary-fixed-dim">$8</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-center">
+<div class="relative">
+<div class="w-72 h-72 md:w-96 md:h-96 rounded-full overflow-hidden border-4 border-[#333333]">
+<img class="w-full h-full object-cover" data-alt="A perfect egg hopper sitting in a cast iron wok with steam rising, golden crispy edges" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAs4oUvNnHiwl15sz2xg6d0_3FQlWgZhJlzGBKaG2WdcOjNfFzATlv5SyTUFG3sQ3wYnVs5YHcvIOze36fCN1iBHSZ-fi3VHM2M7z9Vsg2x-QvGT4tZSL0nkrvWDWiKsQBxiEB_NwhRHh_lLON1HlMHEZWf2XKtrspOwjDVXBJuD_sEgN520xZeVlgAGlh75wvfjaAcXY4MTBcuAeC78tCdrHy4fFM_pDyVP3CkSfDB2sMbACg7McTZEqEOcnecWVgbffI3BNtnw5E"/>
+</div>
+<div class="absolute -top-4 -right-4 bg-primary p-4 rounded-full">
+<span class="material-symbols-outlined text-white text-3xl">star</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Short Eats Section -->
+<section class="mb-32" id="short-eats">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-16 gap-4">
+<h2 class="font-headline text-4xl md:text-5xl text-surface-bright">Short Eats</h2>
+<span class="font-label text-[10px] uppercase tracking-[0.4em] opacity-40">Street Food Refined</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="flex gap-8 group">
+<div class="w-32 h-32 flex-shrink-0 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Golden fried triangular fish patties on a dark slate board with green chili garnish" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzqwaz60KlRG6LSM_Pl9xiMk-71VK0xDrsvXnctbPbqu__DgfphEPwViqGe5b80IBiEFTUreDA5m0FwstdxOgHyuGU4qG7y4X2tH0R-3D1LcrpJ9rxYfzGA43ltjhyQa5NJF65ugEzITcnAxzPpNimhIgmDV4TTfFKM_yz7maLTrE0F8EOJdJEopZDszSfFcXyAwJzqDTTmudSnrAMB0fPBTXYFz9zJ60BMhD2F3rfnDAGc7HpHMBwE0TBUWp6wKFHDcG81yPO7kk"/>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline text-xl text-surface-bright">Spiced Mackerel Patties</h4>
+<span class="font-headline text-lg text-primary-fixed-dim">$12</span>
+</div>
+<p class="text-sm text-surface-dim opacity-70 font-light italic">Three crisp pastry pockets, flaked mackerel, and curry leaf oil.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<div class="w-32 h-32 flex-shrink-0 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Golden cylindrical vegetable rolls with a crisp breadcrumb coating and a small dish of red dipping sauce" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi70KI8Q94akZ-dT11DL0tAshozCc_GcA7qqxD3p07Tp-DHJ_v-f8GtPjcZqSYYucb3NYr0WRSBKMdS4xtz8YAUHfgFynoovpKFcQhs-a3Kv3R3IowIVIg9LTm3-lxMvA5xJZo9prPOMT_WSdzLti4I_eY5aeZtcb6ebWorLcVrWnduA2CcoSsWnjfu7eUWvaxx8aRmmO6FYxL74UPWN5_QZDZmfoU3Onz6vtxk7c3yqGdNutXpyCVIqaJKf-DtmE4nIWCd-tL50g"/>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline text-xl text-surface-bright">Devilled Potato Rolls</h4>
+<span class="font-headline text-lg text-primary-fixed-dim">$10</span>
+</div>
+<p class="text-sm text-surface-dim opacity-70 font-light italic">Breaded and fried, filled with caramelized onions and peppery potato.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<div class="w-32 h-32 flex-shrink-0 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Spiced chickpeas with mustard seeds and coconut shavings in a small white bowl" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB0vRyxS5sUixVCD18jV2BaZLcnsypelhRKpejGGipimAgzPTswHtsZY2el1kMj261yobgNyw5zDoOXY1RuUijuuYgpM33hh9u_UyeINPSWcP6qtgH83ji4IZdrAyPQ1MTfSW464TR-gg4dsQZCeRsRwj5grmINYICnH-H6YJHbSj8V-M8ZMqTM0gjB4eOGWpZBmQ_s9_LR0b6T73DYzLkTd2YoZYcGCpoaGL2hKxU_uy8j_azapDsm0dv1jMKeGIetJLFFw7472cI"/>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline text-xl text-surface-bright">Tempered Kadala</h4>
+<span class="font-headline text-lg text-primary-fixed-dim">$8</span>
+</div>
+<p class="text-sm text-surface-dim opacity-70 font-light italic">Pan-fried chickpeas, shards of fresh coconut, and dry chili flakes.</p>
+</div>
+</div>
+<div class="flex gap-8 group">
+<div class="w-32 h-32 flex-shrink-0 overflow-hidden rounded-lg">
+<img class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all" data-alt="Stack of soft lacy string hoppers on a banana leaf" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkqQbmIvCBdzKYt3AqxnEon6Nv0EFfwUL82oH2dSFJGUWM8nHISW_e-9fbaga2Q-vzDqlmCef_iJaRdrgTCgt3gvFBfd8xrEYkxNBJIn-vtp6QH_CAQBnoTwiyd3_iZi4IPYZ74xoPHIjWW28XK22HQ-QtKRaiVlPqiRxSiCGsOW4Bq6j1PhzTSE0L4zAEDKCllKZjx77zru0v-ILUAIWfytI0BN-Zq9bY4ICvocEtXMlx_JU1S9NWHKjyNotivzz0nONPe_F-usk"/>
+</div>
+<div>
+<div class="flex justify-between items-start mb-1">
+<h4 class="font-headline text-xl text-surface-bright">String Hopper Nest</h4>
+<span class="font-headline text-lg text-primary-fixed-dim">$14</span>
+</div>
+<p class="text-sm text-surface-dim opacity-70 font-light italic">Steamed rice noodle nests served with a light coconut sodhi gravy.</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Execution -->
+<footer class="w-full mt-24 bg-[#1b1c1c] py-12 px-8 flex flex-col items-center gap-8">
+<span class="font-['Noto_Serif'] text-xl italic text-[#ffb4a9]">The Spice &amp; Stone</span>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-[0.2em] text-[#fbf9f8] opacity-50 hover:opacity-100 transition-opacity" href="#">Privacy Policy</a>
+<a class="font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-[0.2em] text-[#fbf9f8] opacity-50 hover:opacity-100 transition-opacity" href="#">Accessibility</a>
+<a class="font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-[0.2em] text-[#fbf9f8] opacity-50 hover:opacity-100 transition-opacity" href="#">Sourcing</a>
+<a class="font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-[0.2em] text-[#fbf9f8] opacity-50 hover:opacity-100 transition-opacity" href="#">Press Kit</a>
+</div>
+<p class="font-['Plus_Jakarta_Sans'] text-xs uppercase tracking-[0.2em] text-surface-dim opacity-40 text-center">
+            © 2024 The Spice &amp; Stone Editorial. Heritage in every grain.
+        </p>
+</footer>
+</body></html>
