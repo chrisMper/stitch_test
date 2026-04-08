@@ -19,6 +19,7 @@ flutter_sdk/
 Thumbs.db
 
 # Project specific
+.agents/
 spice_and_stone/.dart_tool/
 spice_and_stone/build/
 spice_and_stone/.flutter-plugins
